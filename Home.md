@@ -288,6 +288,6 @@ val answer0 = pushSDK.unregisterAllDevices()
 Log.d("TAG", answer0.toString())
 ```
 ###Your application should now be able to receive push messages from the api
-Note: By default, notifications would only appear when your application is in background.
+`Note`: By default, notifications would only appear when your application is in background.
 ### For more usage information - please see:
 •	[Receiving push messages and showing notifications](https://github.com/GlobalMessageServices/BCS-GMS-SDK-Android/wiki/Receiving-push-messages-and-showing-notifications)
