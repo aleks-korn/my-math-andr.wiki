@@ -282,12 +282,12 @@ val answer1 = pushSDK.registerNewDevice(
 Log.d("TAG", answer1.toString())
 ```
 This will register the device within the system and use the specified firebase cloud messaging token<br>
-Note: In case you are trying out this code for the first time, you may want to unregister all devices before registering a new one, so that registration would pass every time. You may do so by adding the following code before registering a device:
+`Note:` In case you are trying out this code for the first time, you may want to unregister all devices before registering a new one, so that registration would pass every time. You may do so by adding the following code before registering a device:
 ```Kotlin
 val answer0 = pushSDK.unregisterAllDevices()
 Log.d("TAG", answer0.toString())
 ```
 ###Your application should now be able to receive push messages from the api
-`Note`: By default, notifications would only appear when your application is in background.
+`Note:` By default, notifications would only appear when your application is in background.
 ### For more usage information - please see:
 •	[Receiving push messages and showing notifications](https://github.com/GlobalMessageServices/BCS-GMS-SDK-Android/wiki/Receiving-push-messages-and-showing-notifications)
